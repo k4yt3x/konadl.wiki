@@ -1,5 +1,3 @@
-# Basic Usages
-
 **This is applicable for Windows and Linux**
 
 If you're an ordinary user and want to download images with it, here's how you can do it easily.
