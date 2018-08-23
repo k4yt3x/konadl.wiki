@@ -27,7 +27,7 @@ You can also set crawler and downloader threads.
 $ python3 konadl_cli.py -o /tmp/konachan -e -s -q -n 10 -c 10 -d 20
 ```
 
-To update new images since the last download use `--update`
+To update new images since the last download use `--update`. Download settings will follow the settings of the initial download.
 
 ```bash
 $ python3 konadl_cli.py -o /tmp/konachan/ --update
