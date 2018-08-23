@@ -1,5 +1,3 @@
-# Getting Started with libkonadl
-
 Here's a simple example of how to use libkonadl library.
 
 ```
