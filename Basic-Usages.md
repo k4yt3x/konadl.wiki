@@ -5,7 +5,8 @@
 If you're an ordinary user and want to download images with it, here's how you can do it easily.
 
 First, clone the project:
-```
+
+```bash
 $ git clone https://github.com/K4YT3X/konadl.git
 $ cd konadl
 ```
@@ -13,24 +14,28 @@ $ cd konadl
 Then simply execute konadl_cli.py.
 
 Here's an example for downloading 10 pages of images including safe, questionable and explicit rated images to directory `/tmp/konachan`.
-```
+
+```bash
 $ python3 konadl_cli.py -o /tmp/konachan -e -s -q -n 10
 ```
 
 You can also set crawler and downloader threads.  
 `-c 10` means 10 crawler threads, 10 by default  
 `-d 20` means 20 downloader threads, 20 by default  
-```
+
+```bash
 $ python3 konadl_cli.py -o /tmp/konachan -e -s -q -n 10 -c 10 -d 20
 ```
 
 To update new images since the last download use `--update`
-```
+
+```bash
 $ python3 konadl_cli.py -o /tmp/konachan/ --update
 ```
 
 Full usage:
-```
+
+```bash
 usage: konadl_cli.py [-h] [-n PAGES] [-a] [-p PAGE] [-y] [-o STORAGE] [-u]
                      [-s] [-q] [-e] [-c CRAWLERS] [-d DOWNLOADERS] [-v]
 
