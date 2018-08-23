@@ -9,7 +9,13 @@ $ git clone https://github.com/K4YT3X/konadl.git
 $ cd konadl
 ```
 
-Then simply execute konadl_cli.py.
+Then install python dependencies
+
+```bash
+$ pip install -r requirements.txt
+```
+
+Finally, simply execute konadl_cli.py.
 
 Here's an example for downloading 10 pages of images including safe, questionable and explicit rated images to directory `/tmp/konachan`.
 
